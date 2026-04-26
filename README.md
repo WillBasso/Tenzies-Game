@@ -1,17 +1,37 @@
-# React + Vite
+# 🎲 Tenzies Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript)
+[![Status](https://img.shields.io/badge/Status-Completed-success)]()
+[![Learning](https://img.shields.io/badge/Learning_Project-Scrimba-FF6B6B)]()
 
-Currently, two official plugins are available:
+> 🎮 An interactive dice game where the goal is to roll until all dice show the same number. Project built as part of the **Learn React** course on [Scrimba](https://scrimba.com).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📸 Preview
+<img src="./screenshots/tenzies-game-beige-nine.vercel.app_.png" alt="Tenzies game - all dice ready to roll" width="500">
 
-## React Compiler
+## 🚀 [Play Demo](https://tenzies-game-beige-nine.vercel.app)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎯 Learning Objectives
 
-## Expanding the ESLint configuration
+This project was built as hands-on practice for the **Learn React** path on Scrimba, focusing on:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Tenzies-Game
+- ✅ **Component-based architecture** with React
+- ✅ **State management** using `useState`
+- ✅ **Side effects** with `useEffect`
+- ✅ **Conditional rendering**
+- ✅ **Immutable data handling** (arrays and objects)
+- ✅ **Event handling** in React
+- ✅ Deployment on **Vercel**
+
+## 🛠️ Technologies
+
+| Technology | Description |
+|------------|-------------|
+| **React 18** | UI library for building interfaces |
+| **Vite** | Fast and modern build tool |
+| **JavaScript** | Game logic and state manipulation |
+| **CSS3** | Responsive styling |
+| **Vercel** | Hosting and continuous deployment |
+
